@@ -2,8 +2,8 @@
 
 OpenTV is an Android TV and mobile media application package. This repository publishes the official OpenTV Android APK release for convenient installation and version tracking.
 
-- **Application ID:** \
-- **Version:** \ (version code \)
+- **Application ID:** `com.opentv.app`
+- **Version:** `1.0.13` (version code `13`)
 - **Minimum Android version:** Android 8.0 / API 26
 - **Target Android version:** API 35
 - **Supported form factors:** Android phones, tablets and Android TV devices
@@ -22,7 +22,10 @@ Download the latest APK from the [Releases page](https://github.com/elephantcos-
 
 Only install APK files from a source you trust. Verify the SHA-256 checksum when needed:
 
-
+```text
+SHA256: a37454cf61b704d8e79fa931e03472af3e83ebfc4e10aa1fdce6028c9d9e762
+File: OpenTV-v1.0.13.apk
+```
 
 ## Permissions
 
