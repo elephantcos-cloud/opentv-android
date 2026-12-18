@@ -3,7 +3,7 @@
 OpenTV is an Android TV and mobile media application package. This repository publishes the official OpenTV Android APK release for convenient installation and version tracking.
 
 - **Application ID:** `com.opentv.app`
-- **Version:** `1.0.14` (version code `14`)
+- **Version:** `1.0.15` (version code `15`)
 - **Minimum Android version:** Android 8.0 / API 26
 - **Target Android version:** API 35
 - **Supported form factors:** Android phones, tablets and Android TV devices
@@ -12,7 +12,7 @@ OpenTV is an Android TV and mobile media application package. This repository pu
 
 Download the latest APK from the [Releases page](https://github.com/elephantcos-cloud/opentv-android/releases/latest):
 
-**[Download OpenTV v1.0.14 APK](https://github.com/elephantcos-cloud/opentv-android/releases/download/v1.0.14/OpenTV-v1.0.14.apk)**
+**[Download OpenTV v1.0.15 APK](https://github.com/elephantcos-cloud/opentv-android/releases/download/v1.0.15/OpenTV-v1.0.15.apk)**
 
 ## Installation
 
@@ -23,8 +23,8 @@ Download the latest APK from the [Releases page](https://github.com/elephantcos-
 Only install APK files from a source you trust. Verify the SHA-256 checksum when needed:
 
 ```text
-SHA256: 4cb7e35d702d28f2e3a1d3df94da211c923c55cdbd47fa68f42835fc933022e8
-File: OpenTV-v1.0.14.apk
+SHA256: 4a58b2b643d3f33753e2ca16e2f50f2ad4a040f643118d04c2954a6d87b52fdb
+File: OpenTV-v1.0.15.apk
 ```
 
 ## Permissions
@@ -33,8 +33,8 @@ The package requests network access, network-state access, optional microphone a
 
 ## Release notes
 
-See the [v1.0.14 release](https://github.com/elephantcos-cloud/opentv-android/releases/tag/v1.0.14) for the published APK, checksum and release metadata.
+See the [v1.0.15 release](https://github.com/elephantcos-cloud/opentv-android/releases/tag/v1.0.15) for the published APK, checksum and release metadata.
 
 ## Search keywords
 
-OpenTV APK, OpenTV Android app, Android TV APK, OpenTV download, com.opentv.app, OpenTV v1.0.14.
+OpenTV APK, OpenTV Android app, Android TV APK, OpenTV download, com.opentv.app, OpenTV v1.0.15.
